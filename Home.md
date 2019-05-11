@@ -1,1 +1,2 @@
-# Launch an Enthereum on Chainstand with Embark
+# Launch Enthereum on Chainstack with Embark
+### This guide will walk you through on how to launch Ethereum on Chainstack with Embark
