@@ -19,6 +19,7 @@ Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for thi
 ![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/2.png)
 
 3. Upon set up, do take note of the points.
+![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/3.png)
 
 
 
