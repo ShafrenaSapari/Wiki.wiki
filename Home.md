@@ -26,7 +26,7 @@ Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for thi
 ## Installing Embark
 1. Install [Embark](https://embark.status.im/docs/installation.html#Installing-Embark) on to your local machine.
 
-2. Before running Embark, open blockchain.js to input the endpoints from Chainstack.
+2. Before running Embark, open blockchain.js to input the endpoints from Chainstack by replacing ```localhost
 ```module.exports = {
   // applies to all environments
   default: {
@@ -43,4 +43,4 @@ Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for thi
       additionalCors: []
     },
     wsHost: "localhost", // WS-RPC server listening interface (default: "localhost")
-    wsPort: 8546 // WS-RPC server listening port (default: 8546)```
+    wsPort: 8546 // WS-RPC server listening port (default: 8546)
