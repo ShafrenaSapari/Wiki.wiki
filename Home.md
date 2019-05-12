@@ -27,7 +27,7 @@ Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for thi
 1. Install [Embark](https://embark.status.im/docs/installation.html#Installing-Embark) on to your local machine.
 
 2. Before running Embark, open blockchain.js to input the endpoints from Chainstack by replacing >localhost
->module.exports = {
+'''module.exports = {
   // applies to all environments
   default: {
     enabled: true,
