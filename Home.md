@@ -19,3 +19,4 @@ Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for thi
 ![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/2.png)
 
 ## Installing Embark
+1. Install [Embark](https://embark.status.im/docs/installation.html#Installing-Embark) on to your local machine. 
