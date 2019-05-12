@@ -14,7 +14,7 @@ To deploy Ethereum node with Chainstack, install these application on to your lo
 ![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/1.png)
 
 2. Next, 
-Name the project.
+name the project.
 Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for this project. Adding a project description is optional. Click Create.
 ![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/2.png)
 
