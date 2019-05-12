@@ -18,5 +18,9 @@ name the project.
 Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for this project. Adding a project description is optional. Click Create.
 ![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/2.png)
 
+3. Upon set up, do take note of the points.
+
+
+
 ## Installing Embark
 1. Install [Embark](https://embark.status.im/docs/installation.html#Installing-Embark) on to your local machine. 
