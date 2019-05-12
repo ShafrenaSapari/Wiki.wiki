@@ -18,10 +18,29 @@ name the project.
 Select [Public Chain](https://docs.chainstack.com/projects/public-chain) for this project. Adding a project description is optional. Click Create.
 ![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/2.png)
 
-3. Upon set up, do take note of the points.
+3. Upon set up, do take note of the endpoints.
 ![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/3.png)
 
 
 
 ## Installing Embark
-1. Install [Embark](https://embark.status.im/docs/installation.html#Installing-Embark) on to your local machine. 
+1. Install [Embark](https://embark.status.im/docs/installation.html#Installing-Embark) on to your local machine.
+
+2. Before running Embark, open blockchain.js to input the endpoints from Chainstack.
+>module.exports = {
+  // applies to all environments
+  default: {
+    enabled: true,
+    rpcHost: "localhost", // HTTP-RPC server listening interface (default: "localhost")
+    rpcPort: 8545, // HTTP-RPC server listening port (default: 8545)
+    rpcCorsDomain: { // Domains from which to accept cross origin requests (browser enforced). This can also be a comma separated list
+      auto: true, // When "auto" is true, Embark will automatically set the cors to the address of the webserver
+      additionalCors: [] // Additional CORS domains to add to the list. If "auto" is false, only those will be added
+    },
+    wsRPC: true, // Enable the WS-RPC server
+    wsOrigins: { // Same thing as "rpcCorsDomain", but for WS origins
+      auto: true,
+      additionalCors: []
+    },
+    wsHost: "localhost", // WS-RPC server listening interface (default: "localhost")
+    wsPort: 8546 // WS-RPC server listening port (default: 8546)<
