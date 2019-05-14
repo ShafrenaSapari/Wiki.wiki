@@ -51,3 +51,4 @@ module.exports = {
     wsPort: 8546 // WS-RPC server listening port (default: 8546)
 ```
 4. Embark will proceed to build like so:
+![Sign in to Chainstack](https://github.com/ShafrenaSapari/Wiki/blob/master/4.gif)
